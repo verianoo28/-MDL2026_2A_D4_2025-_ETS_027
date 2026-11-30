@@ -1,0 +1,624 @@
+{
+  "metadata": {
+    "case_id": "case_03_pohon_tumbang",
+    "title": "Pohon Tumbang di Jl. Kembar Selorejo: Rute Alfamart Olak Alen ke Sumberpucung",
+    "description": "Graf berarah berbobot waktu tempuh (menit) dengan 20 simpul. Pohon tumbang menutup ruas Alfamart -> Melia (koridor Jl. Kembar), rute dialihkan ke koridor Jl. Nasional III. Event 2 membuka kembali ruas tersebut.",
+    "algorithm": "DStarLite"
+  },
+  "total_steps": 23,
+  "initial_topology": {
+    "nodes": [
+      {
+        "id": 0,
+        "label": "Alfamart Olak Alen (Start)",
+        "pos": [
+          0.0,
+          3.0
+        ]
+      },
+      {
+        "id": 1,
+        "label": "SPBU Selorejo",
+        "pos": [
+          -4.0,
+          6.0
+        ]
+      },
+      {
+        "id": 2,
+        "label": "Klinik Pelita Husada",
+        "pos": [
+          -1.0,
+          8.0
+        ]
+      },
+      {
+        "id": 3,
+        "label": "Fene Adventure",
+        "pos": [
+          3.0,
+          8.0
+        ]
+      },
+      {
+        "id": 4,
+        "label": "Hotel Family",
+        "pos": [
+          6.0,
+          8.0
+        ]
+      },
+      {
+        "id": 5,
+        "label": "Gapura Perbatasan",
+        "pos": [
+          10.0,
+          8.0
+        ]
+      },
+      {
+        "id": 6,
+        "label": "Jembatan Lahor",
+        "pos": [
+          13.0,
+          8.0
+        ]
+      },
+      {
+        "id": 7,
+        "label": "Melia Beauty Salon",
+        "pos": [
+          3.0,
+          0.0
+        ]
+      },
+      {
+        "id": 8,
+        "label": "OYO 3128 Hotel Lahor Indah",
+        "pos": [
+          6.0,
+          -1.0
+        ]
+      },
+      {
+        "id": 9,
+        "label": "Bendungan Lahor",
+        "pos": [
+          9.0,
+          -1.0
+        ]
+      },
+      {
+        "id": 10,
+        "label": "Taman Wisata Lahor",
+        "pos": [
+          9.0,
+          -4.0
+        ]
+      },
+      {
+        "id": 11,
+        "label": "Bendungan Karangkates",
+        "pos": [
+          16.0,
+          3.0
+        ]
+      },
+      {
+        "id": 12,
+        "label": "Karangkates Trans Jaya",
+        "pos": [
+          18.5,
+          6.0
+        ]
+      },
+      {
+        "id": 13,
+        "label": "Garasi Vape Indo",
+        "pos": [
+          21.0,
+          3.0
+        ]
+      },
+      {
+        "id": 14,
+        "label": "Rumah Makan Dita",
+        "pos": [
+          24.0,
+          3.0
+        ]
+      },
+      {
+        "id": 15,
+        "label": "Sumberpucung (Goal)",
+        "pos": [
+          26.0,
+          3.0
+        ]
+      },
+      {
+        "id": 16,
+        "label": "Pasar Wlingi",
+        "pos": [
+          -20.0,
+          6.0
+        ]
+      },
+      {
+        "id": 17,
+        "label": "RS Wava Husada Kesamben",
+        "pos": [
+          -13.0,
+          6.0
+        ]
+      },
+      {
+        "id": 18,
+        "label": "Wisata Ondo Sewu",
+        "pos": [
+          -9.0,
+          9.0
+        ]
+      },
+      {
+        "id": 19,
+        "label": "Pasar Selopuro",
+        "pos": [
+          -17.0,
+          11.0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": 0,
+        "to": 7,
+        "weight": 3.0
+      },
+      {
+        "from": 0,
+        "to": 3,
+        "weight": 4.0
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "weight": 8.5
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "weight": 3.0
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "weight": 5.0
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "weight": 2.0
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "weight": 2.0
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "weight": 4.0
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "weight": 3.0
+      },
+      {
+        "from": 6,
+        "to": 11,
+        "weight": 5.0
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "weight": 2.0
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "weight": 2.0
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "weight": 1.0
+      },
+      {
+        "from": 9,
+        "to": 11,
+        "weight": 4.0
+      },
+      {
+        "from": 11,
+        "to": 13,
+        "weight": 2.0
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "weight": 5.0
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "weight": 2.0
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "weight": 1.0
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "weight": 1.0
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "weight": 21.0
+      },
+      {
+        "from": 16,
+        "to": 19,
+        "weight": 14.0
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "weight": 8.0
+      },
+      {
+        "from": 18,
+        "to": 1,
+        "weight": 10.0
+      },
+      {
+        "from": 19,
+        "to": 17,
+        "weight": 14.0
+      }
+    ]
+  },
+  "raw_quantitative_trace": [
+    {
+      "step": 1,
+      "event_type": "INITIALIZATION",
+      "mutations": {
+        "start_node": 0,
+        "goal_node": 15,
+        "km": 0.0,
+        "queue_size": 1
+      }
+    },
+    {
+      "step": 2,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 15,
+        "key": [
+          0.0,
+          0.0
+        ],
+        "g": 0.0,
+        "rhs": 0.0,
+        "queue_size": 1
+      }
+    },
+    {
+      "step": 3,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 14,
+        "key": [
+          1.0,
+          1.0
+        ],
+        "g": 1.0,
+        "rhs": 1.0,
+        "queue_size": 1
+      }
+    },
+    {
+      "step": 4,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 13,
+        "key": [
+          2.0,
+          2.0
+        ],
+        "g": 2.0,
+        "rhs": 2.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 5,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 11,
+        "key": [
+          4.0,
+          4.0
+        ],
+        "g": 4.0,
+        "rhs": 4.0,
+        "queue_size": 3
+      }
+    },
+    {
+      "step": 6,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 12,
+        "key": [
+          4.0,
+          4.0
+        ],
+        "g": 4.0,
+        "rhs": 4.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 7,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 9,
+        "key": [
+          8.0,
+          8.0
+        ],
+        "g": 8.0,
+        "rhs": 8.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 8,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 6,
+        "key": [
+          9.0,
+          9.0
+        ],
+        "g": 9.0,
+        "rhs": 9.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 9,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 8,
+        "key": [
+          10.0,
+          10.0
+        ],
+        "g": 10.0,
+        "rhs": 10.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 10,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 5,
+        "key": [
+          12.0,
+          12.0
+        ],
+        "g": 12.0,
+        "rhs": 12.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 11,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 7,
+        "key": [
+          12.0,
+          12.0
+        ],
+        "g": 12.0,
+        "rhs": 12.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 12,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 0,
+        "key": [
+          15.0,
+          15.0
+        ],
+        "g": 15.0,
+        "rhs": 15.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 13,
+      "event_type": "PATH_FOUND",
+      "mutations": {
+        "active_path": [
+          0,
+          7,
+          8,
+          9,
+          11,
+          13,
+          14,
+          15
+        ],
+        "total_cost": 15.0,
+        "expansions_this_call": 11
+      }
+    },
+    {
+      "step": 14,
+      "event_type": "UPDATE_WEIGHT_EVENT",
+      "mutations": {
+        "target_edge": [
+          0,
+          7
+        ],
+        "old_weight": 3.0,
+        "new_weight": "inf"
+      }
+    },
+    {
+      "step": 15,
+      "event_type": "EXPAND_UNDER",
+      "mutations": {
+        "node": 0,
+        "key": [
+          15.0,
+          15.0
+        ],
+        "g": "inf",
+        "rhs": "inf",
+        "queue_size": 1
+      }
+    },
+    {
+      "step": 16,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 4,
+        "key": [
+          16.0,
+          16.0
+        ],
+        "g": 16.0,
+        "rhs": 16.0,
+        "queue_size": 1
+      }
+    },
+    {
+      "step": 17,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 3,
+        "key": [
+          18.0,
+          18.0
+        ],
+        "g": 18.0,
+        "rhs": 18.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 18,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 2,
+        "key": [
+          20.0,
+          20.0
+        ],
+        "g": 20.0,
+        "rhs": 20.0,
+        "queue_size": 2
+      }
+    },
+    {
+      "step": 19,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 0,
+        "key": [
+          22.0,
+          22.0
+        ],
+        "g": 22.0,
+        "rhs": 22.0,
+        "queue_size": 1
+      }
+    },
+    {
+      "step": 20,
+      "event_type": "PATH_FOUND",
+      "mutations": {
+        "active_path": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          11,
+          13,
+          14,
+          15
+        ],
+        "total_cost": 22.0,
+        "expansions_this_call": 5
+      }
+    },
+    {
+      "step": 21,
+      "event_type": "UPDATE_WEIGHT_EVENT",
+      "mutations": {
+        "target_edge": [
+          0,
+          7
+        ],
+        "old_weight": "inf",
+        "new_weight": 3.0
+      }
+    },
+    {
+      "step": 22,
+      "event_type": "EXPAND_OVER",
+      "mutations": {
+        "node": 0,
+        "key": [
+          15.0,
+          15.0
+        ],
+        "g": 15.0,
+        "rhs": 15.0,
+        "queue_size": 1
+      }
+    },
+    {
+      "step": 23,
+      "event_type": "PATH_FOUND",
+      "mutations": {
+        "active_path": [
+          0,
+          7,
+          8,
+          9,
+          11,
+          13,
+          14,
+          15
+        ],
+        "total_cost": 15.0,
+        "expansions_this_call": 1
+      }
+    }
+  ]
+}
