@@ -1,3 +1,5 @@
+# Nama : Rajbi Muhammad Nizar, NIM = 251524027
+
 # Cara Menjalankan Case 03: Pohon Tumbang
 
 Panduan ini khusus untuk menjalankan skenario **Pohon Tumbang di Jl. Kembar, Selorejo** dengan titik:
